@@ -1,0 +1,6 @@
+interface:
+  display_name: "Request-Scoped Change Guard"
+  short_description: "Keep Codex changes limited to the user's request."
+  default_prompt: "Use $request-scoped-change-guard to complete only the requested change and report unrelated issues separately."
+policy:
+  allow_implicit_invocation: true
